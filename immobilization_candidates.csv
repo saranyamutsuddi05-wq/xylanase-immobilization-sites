@@ -1,0 +1,7 @@
+resnum,resname,chemistry,rsasa,dist_to_active_site_A,candidate
+121,ASP,carboxyl (EDC/NHS),0.704,15.7,True
+4,ASP,carboxyl (EDC/NHS),0.504,20.0,True
+99,LYS,amine (APTES/glutaraldehyde),0.542,24.2,True
+154,LYS,amine (APTES/glutaraldehyde),0.466,20.3,True
+135,LYS,amine (APTES/glutaraldehyde),0.404,15.3,True
+95,LYS,amine (APTES/glutaraldehyde),0.339,17.6,True

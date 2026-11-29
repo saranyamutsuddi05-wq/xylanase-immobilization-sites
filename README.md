@@ -28,6 +28,7 @@ Of 12 Lys/Asp/Glu residues analysed in 1XNB (chain A, catalytic Glu78 and Glu172
 | Lys95 | Amine | 0.34 | 17.6 | Borderline exposure |
 | Lys135 | Amine | 0.40 | 15.3 | Borderline distance |
 | Asp121 | Carboxyl | 0.70 | 15.7 | Borderline distance |
+
 The structure shows four surface-exposed lysines far from the active site (K95, K99, K135, K154), which is consistent with amine-directed coupling being able to preserve activity. This is a hypothesis from a static structure of a model enzyme and was not tested against my thesis data.
 
 ## Limitations
